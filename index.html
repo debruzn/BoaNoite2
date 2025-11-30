@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boa Noite — Dia 2</title>
+  <style>
+   :root{
+  --bg1:#001f3f;   /* azul bem escuro */
+  --bg2:#004d99;   /* azul médio */
+  --accent:#9fc9ff; /* azul claro suave */
+  --text:#f2f8ff;  /* branco azulado */
+  --muted:rgba(242,248,255,0.75); /* branco azulado suave */
+  font-family: Inter, system-ui, sans-serif;
+}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      background: linear-gradient(180deg,var(--bg1),var(--bg2));
+      min-height:100vh; display:flex; align-items:center; justify-content:center;
+      padding:20px; color:var(--text);
+    }
+    .container{
+      width:100%; max-width:420px; background:rgba(255,255,255,0.05);
+      border-radius:22px; padding:24px; box-shadow:0 10px 32px rgba(0,0,0,0.35);
+      position:relative; overflow:hidden;
+    }
+
+    /* coração flutuante */
+    .heart{position:absolute;font-size:26px;opacity:0.12;animation:float 7s infinite ease-in-out;}
+    .h1{left:10%;top:14%;}
+    .h2{left:78%;top:20%;animation-duration:9s}
+    .h3{left:55%;top:72%;animation-duration:11s}
+    @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-20px)}100%{transform:translateY(0)}}
+
+    h1{text-align:center;font-size:26px;margin-bottom:18px;}
+    .message::first-letter{
+      font-size:92px; font-weight:800; line-height:0.8;
+      color:transparent; -webkit-text-stroke:1px rgba(255,255,255,0.15);
+      background:linear-gradient(180deg, rgba(255,255,255,0.4), rgba(255,255,255,0.05));
+      -webkit-background-clip:text;
+      margin-right:6px;
+      float:left;
+    }
+    .message{
+      text-align:center;font-size:18px;color:var(--text);margin-bottom:22px;padding:0 6px;
+    }
+
+    .foto-area{
+      width:100%; height:260px; border-radius:18px; background:rgba(255,255,255,0.08);
+      display:flex; align-items:center; justify-content:center;
+      border:1px dashed rgba(255,255,255,0.18);
+      overflow:hidden;
+    }
+    .foto-area img{width:100%;height:100%;object-fit:cover;border-radius:18px;}
+
+    p.small{text-align:center;margin-top:14px;font-size:14px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="heart h1">💙</div>
+    <div class="heart h2">💙</div>
+    <div class="heart h3">💙</div>
+
+    <h1>Boa noite, meu amor</h1>
+
+    
+    <div class="message">
+      Uuma,duas,três bilhões de vezes eu te amaria de novo. Obrigado por cada dia. seu cabelo ficou muito lindo como sempre. Dorme bem, até amanhã, bjss. Eu te amo!
+    </div>
+
+    <div class="foto-area">
+      <span style="opacity:0.65"><img src="WhatsApp Image 2025-11-28 at 23.33.26.jpeg" alt="Foto especial"></span>
+    </div>
+
+    <p class="small">Dia 2 — feito com carinho para Bruna(Minha princesa).</p>
+  </div>
+</body>
+</html>
